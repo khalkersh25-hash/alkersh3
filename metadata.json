@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Hourly Worker Accounting",
+  "description": "An application for managing hourly worker accounting: hours, payments, notes, worker statements, totals, printing, and exporting. Features a professional dark mode and login, and is enhanced with Gemini for smart data entry, summarization, and name cleaning.",
+  "requestFramePermissions": []
+}
